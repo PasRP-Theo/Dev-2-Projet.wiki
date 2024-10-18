@@ -46,6 +46,10 @@ Pour le développement du jeu, voici les contraintes à respecter :
 
 5. Modularité : Le jeu doit être conçu pour permettre d’ajouter ou de modifier facilement des règles et des défis, sans avoir à tout refaire. Ça permettra d'intégrer de nouvelles idées sans compliquer le système.
 
+7. Budget et échéances
+
+Le budget ne sera pas faramineux car il n'y a pas besoin de grandes ressources pour le projet. La durée estimée sera de environ 10 semaines avec validation intermédiaire des étapes clés.
+
 
 
 
